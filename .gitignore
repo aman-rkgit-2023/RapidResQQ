@@ -1,0 +1,21 @@
+
+# Build files
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Sensitive configuration files
+**/appsettings.json
+**/appsettings.Development.json
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
